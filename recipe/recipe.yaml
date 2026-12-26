@@ -1,6 +1,6 @@
 context:
   name: apache-airflow-providers-discord
-  version: "3.12.5"
+  version: "3.12.6"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/apache_airflow_providers_discord-${{ version }}.tar.gz
-  sha256: 878cc349bacf9b9155dbb721e5b6440b4b825265fd0ee8e9a6648a7ef2a72fa8
+  sha256: b9fa68096ec1c619a79fc2dce49753dbbe9e28bc66f68f1f8e8c93a884522306
 
 build:
   noarch: python
@@ -19,7 +19,7 @@ requirements:
   host:
     - python ${{ python_min }}.*
     - pip
-    - flit-core ==4.1.0
+    - flit-core ==4.2.0
   run:
     - python >=${{ python_min }}
     - apache-airflow >=2.11.0
